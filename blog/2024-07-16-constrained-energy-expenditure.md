@@ -14,7 +14,7 @@ Have you ever spent hours sweating at the gym, only to step on the scale and
 find that your weight has barely changed? Or wondered why some people seem to
 maintain their weight effortlessly, while others make little progress despite
 intense exercise? A groundbreaking model from Herman Pontzer and his team may
-explain why: the “Constrained Total Energy Expenditure” model. First introduced
+explain why: the "Constrained Total Energy Expenditure" model. First introduced
 in 2016, it offers a new perspective on the relationship between physical
 activity and energy expenditure. Yet it hasn't received the attention it
 deserves — and I hope to change that with this article.
@@ -42,7 +42,7 @@ picture: our bodies are far more complex and adaptable than we thought.
 
 ## The adaptive metabolism model
 
-The “Constrained Total Energy Expenditure” model is based on the idea that our
+The "Constrained Total Energy Expenditure" model is based on the idea that our
 bodies have a limited daily energy budget.[^1] In other words, there's an upper
 limit to how many calories our bodies can burn in a day, regardless of how much
 we exercise (see Figure 2).

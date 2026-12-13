@@ -111,8 +111,8 @@ directly what I want to change.
 
 That's still Vim's greatest strength in my eyes. Individual commands can be
 combined like parts of a language. `c` stands for _change_, `i` for _inside_,
-and `w` for _word_. Put those three little pieces together and you get “change
-the inside of this word.” The same idea works with quotation marks, parentheses,
+and `w` for _word_. Put those three little pieces together and you get "change
+the inside of this word." The same idea works with quotation marks, parentheses,
 paragraphs, and many other text objects. Eventually, you stop consciously
 translating each letter.
 

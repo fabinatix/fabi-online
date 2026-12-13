@@ -27,7 +27,7 @@ experience with you.
     <img src="./img/wearable-sales.png"
          alt="Global sales of wearable devices">
     <figcaption>
-        Statistics on “Global wearable device sales through 2019,” via
+        Statistics on "Global wearable device sales through 2019," via
         de.statista.com, URL
         [https://de.statista.com/statistik/daten/studie/515723/umfrage/absatz-von-wearables-weltweit/](https://de.statista.com/statistik/daten/studie/515723/umfrage/absatz-von-wearables-weltweit/),
         accessed January 23, 2021, at 12:00 p.m.
@@ -59,9 +59,9 @@ chose the particular product I did.
 After doing plenty of research, I quickly narrowed it down to the market leaders,
 Fitbit and Garmin. Garmin has an excellent reputation in the aviation community,
 so I focused on its products and eventually chose the **Garmin vívosmart 4**.
-Reviews praised its comfort and accuracy. It also has a feature called “Body
-Battery,” which tells you “when the best time is to train or when you should
-recover.” (1) It all sounded promising.
+Reviews praised its comfort and accuracy. It also has a feature called "Body
+Battery," which tells you "when the best time is to train or when you should
+recover." (1) It all sounded promising.
 
 ![Garmin vívosmart](./img/garmin-vivosmart-standalone.jpg)
 
@@ -115,19 +115,19 @@ you to get up and move, but mostly stays in the background, quietly keeping an
 eye on your body. Christoph Koch put it very well in his book _Measuring My
 World: Confessions of a Self-Tracker_, and his words reflect my own experience:
 
-> “I have improved my quality of life — not so much through radical new
+> "I have improved my quality of life — not so much through radical new
 > discoveries as through the motivation to make the right choice a little more
 > often in all those small, seemingly insignificant moments. Eat less, drink
 > less coffee, move more, read more, sleep better. And then there's the hard to
 > describe fascination with the bar charts and curves in the various analyses of
-> my data, which seem to appear out of nowhere but have a real source: my life.”
+> my data, which seem to appear out of nowhere but have a real source: my life."
 
 **Black and white:** Fitness trackers give you hard facts and undeniable
 numbers. They're not always 100% accurate, and small measurement errors are more
 the rule than the exception. Even so, their records come reasonably close to
 reality and can help you become more aware of your activity level and related
-health. That's where the somewhat unwieldy title of this article, “A Fitness
-Tracker That Raises Your Health Awareness,” comes from.
+health. That's where the somewhat unwieldy title of this article, "A Fitness
+Tracker That Raises Your Health Awareness," comes from.
 
 <figure>
     <img src="./img/garmin-connect-web-screenshot.jpg"
@@ -176,6 +176,6 @@ simply staying motivated. I think it's well worth giving one a try. And for
 anyone concerned about their personal data, here's another thought-provoking
 quote from the Christoph Koch book I mentioned earlier:
 
-> “Through [self-tracking], I reclaim control over my data, at least insofar as
+> "Through [self-tracking], I reclaim control over my data, at least insofar as
 > I make it accessible to myself. [...] Even if we decide against self-tracking,
-> others have been measuring and monitoring us for a long time.”
+> others have been measuring and monitoring us for a long time."

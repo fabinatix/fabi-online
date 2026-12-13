@@ -186,7 +186,7 @@ convincing.
 Solid isn't a new idea. Berners-Lee has been working on it for years. The
 technology exists, tutorials are available, and community pods such as
 [solidcommunity.net](https://solidcommunity.net/) are up and running. What it's
-missing isn't the “how,” but the “why” — or, more precisely, widespread public
+missing isn't the "how," but the "why" — or, more precisely, widespread public
 awareness that there's a problem worth solving.
 
 I'm not a Solid evangelist. I don't know whether the project will ever take off.

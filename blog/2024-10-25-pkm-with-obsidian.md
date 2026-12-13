@@ -259,8 +259,8 @@ connected into a large network of knowledge.
 Another benefit of the bottom-up approach is that it makes notes easier to
 find. With a top-down system, you need to know and follow the entire path from
 the root folder to the information you're looking for. A bottom-up structure
-gives you several ways to reach it. Instead of asking, “Which folder did I put
-this note in?” you can ask, “Which other notes or topics is this connected to?”
+gives you several ways to reach it. Instead of asking, "Which folder did I put
+this note in?" you can ask, "Which other notes or topics is this connected to?"
 Of course, that only works if you link your notes well and/or use tags. It takes
 some getting used to, but you'll soon notice how much more intuitive — and
 enjoyable — it is to move through your content by association. It feels a bit
@@ -335,7 +335,7 @@ describes a state of deep immersion in a task, where you feel so focused and
 motivated that you lose track of time and the work seems to move along
 effortlessly.
 
-[^7]: WYSIWYG stands for “What You See Is What You Get.” It refers to software
+[^7]: WYSIWYG stands for "What You See Is What You Get." It refers to software
 that lets you edit content in a form that resembles the final printed or
 displayed result.
 

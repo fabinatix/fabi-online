@@ -94,7 +94,7 @@ between 2000 and 2018.[^5]
 Let's get one thing out of the way: unfortunately, there's no single solution.
 As is often the case, there are several ways to address the problem, some more
 promising than others. A lot more research is still needed. Projects like
-Airbus's “Blue Condor” (more on that below) show how seriously the industry is
+Airbus's "Blue Condor" (more on that below) show how seriously the industry is
 taking the issue — and how important it is to tackle it as quickly as possible.
 
 ### Solution 1: Alternative fuels
@@ -194,36 +194,36 @@ horizons this research opens up.
 - Google Research: [Project
   Contrails](https://sites.research.google/contrails/)
 
-[^1]: DLR, [“Contrails”](https://www.dlr.de/pa/desktopdefault.aspx/tabid-2554/3836_read-5746/)
+[^1]: DLR, ["Contrails"](https://www.dlr.de/pa/desktopdefault.aspx/tabid-2554/3836_read-5746/)
 
-[^2]: World Meteorological Organization, [“Homogenitus”](https://cloudatlas.wmo.int/en/homogenitus.html), International Cloud Atlas.
+[^2]: World Meteorological Organization, ["Homogenitus"](https://cloudatlas.wmo.int/en/homogenitus.html), International Cloud Atlas.
 
-[^3]: World Meteorological Organization, [“Homomutatus”](https://cloudatlas.wmo.int/en/homomutatus.html), International Cloud Atlas.
+[^3]: World Meteorological Organization, ["Homomutatus"](https://cloudatlas.wmo.int/en/homomutatus.html), International Cloud Atlas.
 
-[^4]: DLR (2021), [“Preventing contrails with the right flight
-altitude”](https://www.dlr.de/de/aktuelles/nachrichten/2021/04/20211103_verhinderung-von-kondensstreifen-mit-der-richtigen-flughoehe)
+[^4]: DLR (2021), ["Preventing contrails with the right flight
+altitude"](https://www.dlr.de/de/aktuelles/nachrichten/2021/04/20211103_verhinderung-von-kondensstreifen-mit-der-richtigen-flughoehe)
 
-[^5]: Lee, D.S. et al. (2021), [“The contribution of global aviation to
+[^5]: Lee, D.S. et al. (2021), ["The contribution of global aviation to
 anthropogenic climate forcing for 2000 to
-2018”](https://www.sciencedirect.com/science/article/pii/S1352231020305689)
+2018"](https://www.sciencedirect.com/science/article/pii/S1352231020305689)
 
-[^6]: IATA (2023), [“Net zero 2050: sustainable aviation
-fuels”](https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet---alternative-fuels/), Fact Sheet.
+[^6]: IATA (2023), ["Net zero 2050: sustainable aviation
+fuels"](https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet---alternative-fuels/), Fact Sheet.
 
-[^7]: Isabel Henrich (2022), [“Explained: How the WET concept
-works”](https://aeroreport.de/de/good-to-know/kurz-erklaert-so-funktioniert-das-wet-konzept), MTU Aero Engines.
+[^7]: Isabel Henrich (2022), ["Explained: How the WET concept
+works"](https://aeroreport.de/de/good-to-know/kurz-erklaert-so-funktioniert-das-wet-konzept), MTU Aero Engines.
 
-[^8]: Airbus (2023), [“Contrail-chasing Blue Condor makes Airbus’ first full
+[^8]: Airbus (2023), ["Contrail-chasing Blue Condor makes Airbus’ first full
 hydrogen-powered
-flight”](https://www.airbus.com/en/newsroom/stories/2023-11-contrail-chasing-blue-condor-makes-airbus-first-full-hydrogen-powered)
+flight"](https://www.airbus.com/en/newsroom/stories/2023-11-contrail-chasing-blue-condor-makes-airbus-first-full-hydrogen-powered)
 
 [^9]: Lassak, Frank (2023), _FLY GREEN – Sustainable Aviation_ (1st ed.),
 Motorbuch Verlag, Stuttgart.
 
-[^10]: Airbus (2023), [“Contrail-chasing Blue Condor makes Airbus’ first full
+[^10]: Airbus (2023), ["Contrail-chasing Blue Condor makes Airbus’ first full
 hydrogen-powered
-flight”](https://www.airbus.com/en/newsroom/stories/2023-11-contrail-chasing-blue-condor-makes-airbus-first-full-hydrogen-powered)
+flight"](https://www.airbus.com/en/newsroom/stories/2023-11-contrail-chasing-blue-condor-makes-airbus-first-full-hydrogen-powered)
 
-[^11]: Sausen, Robert et al. (2023), [“Can we successfully avoid persistent
+[^11]: Sausen, Robert et al. (2023), ["Can we successfully avoid persistent
 contrails by small altitude adjustments of flights in the real
-world?”](https://elib.dlr.de/200025/1/Sausen%202023%20metz__Can_we_successfully_avoid_persistent_contrails_by_small_altitude_adjustments_of_flights_in_the_real_world_102979.pdf)
+world?"](https://elib.dlr.de/200025/1/Sausen%202023%20metz__Can_we_successfully_avoid_persistent_contrails_by_small_altitude_adjustments_of_flights_in_the_real_world_102979.pdf)

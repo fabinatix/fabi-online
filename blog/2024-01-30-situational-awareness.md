@@ -88,8 +88,8 @@ Enough theory! How can you develop good situational awareness?
 
 ### Tips for better situational awareness
 
-One of my flight instructors kept drilling this into me: “Stay ahead of the
-aircraft.” That meant aiming for Level 3 in the situational-awareness model
+One of my flight instructors kept drilling this into me: "Stay ahead of the
+aircraft." That meant aiming for Level 3 in the situational-awareness model
 (being _ahead_ of the aircraft) and maintaining that level (always _stay_
 ahead). As we've seen, you can't jump straight to Level 3 without first
 establishing Levels 1 (perceiving) and 2 (understanding). Here are a few lessons
@@ -109,7 +109,7 @@ from my pilot training, along with best practices for each level.
 - Set priorities.
 - Avoid distractions.
 - Adjust your monitoring to the demands of the current flight phase. This is
-  the idea behind a “sterile cockpit.”
+  the idea behind a "sterile cockpit."
 
 ---
 
@@ -136,7 +136,7 @@ from my pilot training, along with best practices for each level.
 - Tell others what you expect to happen. This helps create [shared mental
   models](#shared-mental-models).
 - Compare your expectations with your goals.
-- Assess the risks. Ask yourself, “What if?”
+- Assess the risks. Ask yourself, "What if?"
 - Prepare for things to go off plan. Expect visual illusions, missing
   information, and so on.
 - Adjust your plan when needed.
@@ -167,7 +167,7 @@ these tunnel-vision moments, which are often time-critical:
    for help. That's not a sign of weakness; it shows that you're acting
    responsibly and want to keep everyone on board safe.
 
-4. **“Buy” yourself time:** Sometimes you need time to get your bearings. One
+4. **"Buy" yourself time:** Sometimes you need time to get your bearings. One
    way to do that is to fly a holding pattern and deliberately slow down the
    flight's progress.
 
@@ -209,7 +209,7 @@ we've covered to use.
 - **Road safety:** Pay attention to your surroundings and potential hazards
   when driving. Try to see things from the perspective of other road users and
   anticipate what they might do. Watch their signals, where they're looking, and
-  so on. Regularly ask yourself “What if?” For example, what if I suddenly had
+  so on. Regularly ask yourself "What if?" For example, what if I suddenly had
   a tire blowout?
 
 ### Work
@@ -264,8 +264,8 @@ Systems](https://journals.sagepub.com/doi/abs/10.1518/001872095779049543), p. 57
 Work](https://doi.org/10.1016/B0-12-657410-3/00533-X), _Encyclopedia of Applied
 Psychology_, p. 497.
 
-[^8]: For example, Mosier, K. L., & Chidester, T. R. (1991), “Situation
-assessment and situation awareness in a team setting,” pp. 798–800.
+[^8]: For example, Mosier, K. L., & Chidester, T. R. (1991), "Situation
+assessment and situation awareness in a team setting," pp. 798–800.
 
 [^9]: A well-known quote attributed to Albert Einstein.
 

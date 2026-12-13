@@ -37,7 +37,7 @@ And that's why it's worth taking a closer look at this approach.
 ## Code editor vs. IDE
 
 A recommendation kept coming up among the developers I work with: _Why don't
-you use IntelliJ? It's a “real” IDE._ JetBrains'
+you use IntelliJ? It's a "real" IDE._ JetBrains'
 [IntelliJ IDEA](https://www.jetbrains.com/idea/) undoubtedly has a lot to offer,
 especially in the Java world. And yes, for large and complex enterprise
 applications it has features that VS Code doesn't (yet) fully cover. But I
@@ -111,7 +111,7 @@ I think many developers today struggle to find the right balance between
 breadth and depth. It's tempting to try to keep up with everything as technology
 evolves at breakneck speed. But real strength often comes from deliberately
 choosing a few areas or tools and becoming truly excellent at them. Once you've
-really understood and “mastered” something, the underlying concepts become much
+really understood and "mastered" something, the underlying concepts become much
 clearer. Those fundamental principles can then be surprisingly easy to apply to
 other technologies, programming languages, and frameworks.
 
@@ -147,7 +147,7 @@ how well do you really know it?_
 Tools don't make great developers in the end. But the willingness to master
 your tools does. ThePrimeagen put it well in a conversation with Lex Fridman:
 
-> “The editor obviously does not make the programmer, but I think it says a lot
+> "The editor obviously does not make the programmer, but I think it says a lot
 > about your character as a programmer if you don't know how to use your editor
 > well. There's something about a person who's willing to commit their life to
 > programming and spend literally 50,000 hours doing an activity over the course
@@ -158,7 +158,7 @@ your tools does. ThePrimeagen put it well in a conversation with Lex Fridman:
 > craft. [...] I want to see the person that just knows how to use it, and they
 > know how to use it well. When there's a problem, they can say why the problem
 > exists, and they can go and fix the problem. To me, that's like: there you go,
-> you've done it. You now know your tool. Go forth and conquer with said tool.”
+> you've done it. You now know your tool. Go forth and conquer with said tool."
 >
 > ~ _[Michael Paulson, aka ThePrimeagen
 > (2025)](https://youtu.be/PkbjvbjLAug?si=m3fYFlFwri-y19L5&t=589)_

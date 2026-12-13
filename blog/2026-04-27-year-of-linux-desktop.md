@@ -56,7 +56,7 @@ desktop applications. That means the operating system and compatibility issues
 are fading into the background. As long as I have a reasonably up-to-date
 browser, I can do most of my day-to-day work regardless of the operating
 system. On top of that, Flatpak and similar tools have elegantly solved the old
-problem of “dependency hell.” Applications run in a kind of sandbox and bring
+problem of "dependency hell." Applications run in a kind of sandbox and bring
 their own libraries with them. No more conflicts with the rest of the system,
 no worrying about updates — it just works. And gaming hasn't been a reason to
 avoid Linux for a long time, thanks to projects like Proton and the Steam Deck.
@@ -83,7 +83,7 @@ need than by strategic pressure — can make these systems feel as though they'r
 constantly being expanded, rebuilt, and repositioned, often without a clear
 benefit to the people who use them every day. The current AI hype only makes
 this more obvious. New assistants and features suddenly appear everywhere, not
-necessarily because anyone needs them, but to say: “Hey, we can do AI, too.”
+necessarily because anyone needs them, but to say: "Hey, we can do AI, too."
 
 This way of building software isn't new. In _The Cathedral and the Bazaar_,
 Raymond describes the cathedral model as a system planned centrally, controlled
@@ -120,7 +120,7 @@ install new tracking sensors or rearrange the furniture. Linux, on the other
 hand, is your own home. Sure, sometimes you have to fix the roof yourself, but
 every line of configuration belongs to you.
 
-## The “just for fun” factor
+## The "just for fun" factor
 
 But do you know the real reason I won't go back? It's not just control or
 privacy. It's the fun.

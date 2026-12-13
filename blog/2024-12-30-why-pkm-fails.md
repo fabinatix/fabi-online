@@ -51,7 +51,7 @@ more plugin here, a different structure there.
     <figcaption>
         I've been on a long journey through different tools — from Evernote and
         traditional notebooks to modern apps like Notion and Obsidian. Each new
-        tool promised to finally be “the one” that met all my needs. But I've
+        tool promised to finally be "the one" that met all my needs. But I've
         learned that focusing on the tool alone doesn't solve the problem.
     </figcaption>
 </figure>
@@ -123,7 +123,7 @@ knowledge instead of using and developing what you already have.
 
 A working PKM system isn't an end in itself; it's a tool that helps you use
 knowledge effectively and achieve your goals. The point isn't to collect more
-and more information or build the “perfect” system. It's to develop a system
+and more information or build the "perfect" system. It's to develop a system
 that adapts to your needs and offers lasting value. Focus on processing and
 applying your notes, keep your structures flexible, and don't fall into the
 trap of chasing every new tool. In the end, it isn't how much you know that

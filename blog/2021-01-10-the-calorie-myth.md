@@ -15,10 +15,10 @@ coverImage: './img/kalorien-mythos.jpg'
 ---
 
 For many people, the beginning of a new year is a chance to embrace a healthier
-lifestyle. Resolutions range from “exercise more” and “spend more time with
-family and friends” to “spend less time on social media.” A survey conducted last
-November found that the most popular resolution was, unsurprisingly, “eat
-healthier.”[^1] In light of that, I want to explore a topic that could have a
+lifestyle. Resolutions range from "exercise more" and "spend more time with
+family and friends" to "spend less time on social media." A survey conducted last
+November found that the most popular resolution was, unsurprisingly, "eat
+healthier."[^1] In light of that, I want to explore a topic that could have a
 major impact on whether we succeed at that particular resolution.
 
 ## Fill 'er up
@@ -53,8 +53,8 @@ exercise, and in your free time. While most sites give roughly the same figure
 for your basal metabolic rate, their estimates of physical activity quickly
 become opaque: you can't tell how much each listed activity contributes to the
 calorie total. Some options are downright bizarre. During my research, I came
-across “personal care (showering, makeup, styling),” “surfing the internet,” and
-my personal favorite, “kissing (gently).” You have to enter how many hours or
+across "personal care (showering, makeup, styling)," "surfing the internet," and
+my personal favorite, "kissing (gently)." You have to enter how many hours or
 minutes a day you spend on each activity. For the curious: according to
 Apotheken-Umschau, an hour of gentle kissing burns 65 kcal.
 
@@ -104,7 +104,7 @@ kilocalories.[^5]
 
 ## Transformation, not combustion
 
-It's obvious that “burning” food in our bodies has little in common with doing
+It's obvious that "burning" food in our bodies has little in common with doing
 so under laboratory conditions. We should also replace the image of calories
 being burned — which suggests that nothing is left over — with one of energy being
 transformed. Energy expenditure varies from person to person, over time, and
@@ -134,7 +134,7 @@ drastically restrictive.
    feels right.
 
 3. **Avoid extreme diets.** The word _diet_ comes from the ancient Greek
-   _diaita_, meaning “way of life.” That's the point: the goal should always be
+   _diaita_, meaning "way of life." That's the point: the goal should always be
    to develop healthy, balanced eating habits for the long term. A diet can give
    you a useful motivational boost, but it can also be deeply frustrating,
    especially when the results you want don't come quickly.
@@ -169,24 +169,24 @@ drastically restrictive.
 - Huel GmbH: [A beginner's guide to
   nutrition](https://de.huel.com/pages/ernaehrungsleitfaden)
 
-[^1]: Statista Research Department (2020), [“What are your resolutions for
-2021?”](https://de.statista.com/statistik/daten/studie/952182/umfrage/umfrage-in-deutschland-zu-den-beliebtesten-neujahrsvorsaetzen/)
+[^1]: Statista Research Department (2020), ["What are your resolutions for
+2021?"](https://de.statista.com/statistik/daten/studie/952182/umfrage/umfrage-in-deutschland-zu-den-beliebtesten-neujahrsvorsaetzen/)
 
 [^2]: Taleb, N. (2015), _The Black Swan: The Impact of the Highly Improbable_,
 Random House, New York.
 
-[^3]: Official Journal of the European Union (2011), [“Regulation (EU) No
+[^3]: Official Journal of the European Union (2011), ["Regulation (EU) No
 1169/2011 of the European Parliament and of the
-Council”](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32011R1169)
+Council"](https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32011R1169)
 
-[^4]: Merrill A., et al. (1973), “Energy value of foods: basis and derivation,”
+[^4]: Merrill A., et al. (1973), "Energy value of foods: basis and derivation,"
 _Agriculture Handbook No. 74_, ARS United States Department of Agriculture,
 Washington, DC.
 
-[^5]: Linde, K. (2007), [“Measuring Calories in Food: the Bomb
-Calorimeter”](https://fscimage.fishersci.com/cmsassets/downloads/segment/Scientific/pdf/foodtrack_spring_07.pdf),
+[^5]: Linde, K. (2007), ["Measuring Calories in Food: the Bomb
+Calorimeter"](https://fscimage.fishersci.com/cmsassets/downloads/segment/Scientific/pdf/foodtrack_spring_07.pdf),
 _Food Track_, Fisher Scientific Company L.L.C.
 
-[^6]: Rajan, E. (2019), [“Digestion: How long does it
-take?”](https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340),
+[^6]: Rajan, E. (2019), ["Digestion: How long does it
+take?"](https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340),
 Mayo Foundation for Medical Education and Research.

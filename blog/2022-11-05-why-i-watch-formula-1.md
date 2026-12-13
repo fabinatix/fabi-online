@@ -88,7 +88,7 @@ excitement with safety.
 
 ![As a pilot, I find the logistics behind Formula 1 fascinating — and planes like this one are part of it.](./img/dhl-cargo-plane.jpg 'DHL cargo plane supporting Formula 1 logistics')
 
-By “behind the scenes,” I mean everything that happens out of view — and that
+By "behind the scenes," I mean everything that happens out of view — and that
 you won't even find on Wikipedia. Logistics is at the top of my list. Most
 viewers hardly notice it, but it's central to Formula 1. How else could the
 sport fit 22 races into a ten-month season? Only a sophisticated logistics

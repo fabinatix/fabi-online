@@ -25,7 +25,7 @@ pride, and fear.
 
 First, I'd like to give you an overview of the current state of autonomy in
 aviation. As I mentioned, the autopilot handles most of the flying. But
-“handles” isn't quite the right word; “assists” is more accurate. The core
+"handles" isn't quite the right word; "assists" is more accurate. The core
 purpose of an autopilot is to reduce the pilots' workload so they can focus on
 more important tasks, such as monitoring the flight, communicating, and making
 decisions in an emergency. From a pilot's perspective, cruise is also a fairly

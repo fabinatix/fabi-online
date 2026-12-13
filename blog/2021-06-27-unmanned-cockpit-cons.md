@@ -66,8 +66,8 @@ lecturers from DFS, Germany's air navigation service provider. They would give
 lectures or take charge of entire modules. One lecture covered ADS-B, a
 technology that lets an aircraft determine its position using satellite
 navigation or other sensors and transmit it periodically so it can be tracked.
-I still remember what the lecturer said: “In aviation, everything moves very,
-very slowly.”
+I still remember what the lecturer said: "In aviation, everything moves very,
+very slowly."
 
 And that's exactly the point. Wherever you look, aviation relies on technology
 from another era. Take the Boeing 737-300, which first flew in 1967 and still
@@ -95,8 +95,8 @@ how unlikely rapid change would be.
 Things get much harder when you remember that a human is always there as a
 backup when the aircraft's systems can't figure out what to do. In airline
 cockpits, the flight management system (FMS) and therefore the autopilot don't
-always behave as expected. The pilots then ask themselves, “What on earth is it
-doing?” and take control of the aircraft. This highlights what humans will be
+always behave as expected. The pilots then ask themselves, "What on earth is it
+doing?" and take control of the aircraft. This highlights what humans will be
 better at than machines for the foreseeable future: overseeing the entire
 flight, from preparation through to after landing; making decisions in
 unpredictable situations, such as volcanic ash clouds, bomb threats, and
@@ -122,11 +122,11 @@ future. Look a little more closely at autonomy and machine learning, and you'll
 quickly find a long list of challenges. Robots are good at things people find
 difficult, such as calculations, but poor at things people find easy, such as
 interpreting images. Fei-Fei Li, an expert in computer vision and machine
-learning at Stanford University, puts it well: “Even the smartest machines are
+learning at Stanford University, puts it well: "Even the smartest machines are
 blind. [...] Yes, we have prototypes of cars that can drive themselves. But
 without intelligent vision, they can't really distinguish between a crumpled
 paper bag on the road, which you can run over, and a rock of the same size,
-which you should avoid.”
+which you should avoid."
 
 There are also social factors to consider. It won't help airlines to replace
 expensive flight crews with machines if passengers don't trust autonomous
@@ -175,6 +175,6 @@ Cockpit Association (ECA):
 > It not only allows an aircraft to be flown with just one pilot, but enables a
 > single pilot, acting as captain, to take the aircraft through flight
 > preparation, from takeoff to landing and disembarkation. The name of this
-> wonder product? Our working title is... “The First Officer.”
+> wonder product? Our working title is... "The First Officer."
 
 Thanks for reading, and see you next time.

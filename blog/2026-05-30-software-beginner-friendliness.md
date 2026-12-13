@@ -16,7 +16,7 @@ coverImage: './img/clippy.png'
 
 Let me start by saying this isn't a story about Vim. It's not a story about niche
 tools in general, either. It's a critique of the ubiquitous dogma of
-“beginner-friendliness.” This article is an attempt to understand why digital
+"beginner-friendliness." This article is an attempt to understand why digital
 tools need a learning curve, and how a clunky piece of software from the 1990s
 changed my idea of what makes a good digital tool.
 

@@ -14,10 +14,10 @@ coverImage: './img/irritating-sign.jpg'
 
 A few weeks ago, YouTube recommended a video that I haven't been able to stop
 thinking about: Kate Canales' TED Talk on the [unexpected brilliance of
-makeshift signs](https://www.youtube.com/watch?v=5CvlKCBrPHI){:target="\_blank"}.
-She shows photos of signs someone put up because the original design wasn't
-intuitive enough. “Push then pull.” “This is a light switch.” “Use other door.”
-Small corrections to reality, often attached with tape.
+makeshift signs](https://www.youtube.com/watch?v=5CvlKCBrPHI). She shows photos
+of signs someone put up because the original design wasn't intuitive enough.
+"Push then pull." "This is a light switch." "Use other door." Small corrections
+to reality, often attached with tape.
 
 ![Images from Kate Canales' talk](./img/makeshift-signs.png 'Makeshift signs on a light switch and a door')
 
@@ -97,14 +97,14 @@ it clear that signs are a common sight in public offices.
 ## The realization
 
 For someone like me, who builds software for the public, makeshift signs aren't
-just “lovely, human problem-solving,” as Kate calls them. They're the most
+just "lovely, human problem-solving," as Kate calls them. They're the most
 honest bug reports you'll ever get — if you're willing to go on site, observe,
 and talk to the people there.
 
 A few things really stayed with me:
 
 1. **Signs are symptoms, not causes.** A note on the wall is almost never a
-   sign that people are “too stupid.” It's an unmistakable indication that the
+   sign that people are "too stupid." It's an unmistakable indication that the
    software or process isn't intuitive at that point.
 
 2. **The developer's logic rarely survives the waiting room.** When we're
@@ -122,8 +122,8 @@ A few things really stayed with me:
 
 Kate starts her talk intending to collect examples of bad design, but comes
 away with a different realization: to her, the signs are evidence that we still
-need each other in the real world to figure out even the simplest things (“Do I
-push or pull this door?”). Someone took the time to leave a note to make things
+need each other in the real world to figure out even the simplest things ("Do I
+push or pull this door?"). Someone took the time to leave a note to make things
 a little easier for the next person. I love that thought, but as someone who
 actually writes the software behind these signs, it isn't quite enough for me.
 I can't be satisfied with people on site patching our gaps with tape.
