@@ -60,7 +60,8 @@ entries, you should be able to find the command quickly. To test things out,
 let's add this one to the file:
 
 ```bash
-# Search recursively for warnings and errors, ignoring Git directories
+# Search recursively for warnings and errors,
+# ignoring Git directories
 grep -RInE --exclude-dir=.git 'ERROR|WARN' .
 ```
 
@@ -83,7 +84,8 @@ __fzf_history_with_favorites__() {
     selected=$(
         {
             history | tac | sed -E 's/^ +[0-9]+ +//'
-            grep -vE '^[[:space:]]*(#|$)' "$HOME/.bash_favorites" 2>/dev/null
+            grep -vE '^[[:space:]]*(#|$)' \
+                "$HOME/.bash_favorites" 2>/dev/null
         } |
             awk '!seen[$0]++' |
             fzf --no-preview --query "$READLINE_LINE"
