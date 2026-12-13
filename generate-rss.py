@@ -8,9 +8,10 @@ import re
 import xml.etree.ElementTree as ET
 
 
-SITE_URL = "https://fabi-online.de"
+SITE_URL = "https://www.fabi-online.de"
+FEED_URL = f"{SITE_URL}/rss"
 BLOG_DIR = Path("blog")
-OUTPUT = Path("rss.xml")
+OUTPUT = Path("rss")
 
 
 def front_matter(path):
@@ -42,18 +43,27 @@ for path in BLOG_DIR.glob("*.md"):
 posts.sort(key=lambda post: post[0], reverse=True)
 
 rss = ET.Element("rss", version="2.0")
+ET.register_namespace("atom", "http://www.w3.org/2005/Atom")
 channel = ET.SubElement(rss, "channel")
 ET.SubElement(channel, "title").text = "Fabian's Blog"
 ET.SubElement(channel, "link").text = f"{SITE_URL}/blog/"
 ET.SubElement(channel, "description").text = "Articles from Fabian's blog"
 ET.SubElement(channel, "language").text = "en"
+ET.SubElement(
+    channel,
+    "{http://www.w3.org/2005/Atom}link",
+    href=FEED_URL,
+    rel="self",
+    type="application/rss+xml",
+)
 
 for post_date, title, path in posts:
     url = f"{SITE_URL}/blog/{path.name}.html"
+    stable_id = f"{SITE_URL}/blog/{path.stem}"
     item = ET.SubElement(channel, "item")
     ET.SubElement(item, "title").text = title
     ET.SubElement(item, "link").text = url
-    ET.SubElement(item, "guid", isPermaLink="true").text = url
+    ET.SubElement(item, "guid", isPermaLink="true").text = stable_id
     published = datetime.combine(post_date, time.min, timezone.utc)
     ET.SubElement(item, "pubDate").text = format_datetime(published, usegmt=True)
 
