@@ -1,0 +1,31 @@
+name: check links
+
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    name: Check outgoing links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Check links with Lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose
+            --no-progress
+            --scheme http
+            --scheme https
+            './**/*.md'
+            './**/*.html'
+            './**/*.css'
+          fail: true
+          jobSummary: true
