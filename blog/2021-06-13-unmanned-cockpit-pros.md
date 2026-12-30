@@ -45,13 +45,13 @@ system that works alongside them — much like a copilot.
     <figcaption>
         Passengers can activate Autoland with the push of a button, then sit
         back and relax. _Photo by [Garmin
-        Ltd.](https://discover.garmin.com/de-DE/autonomi/)_
+        Ltd.](https://www.garmin.com/en-US/autonomi/autoland/)_
     </figcaption>
 </figure>
 
 Back to the current state of the art. One semi-autonomous system already
 installed in a small number of light aircraft is [Garmin
-Autoland](https://discover.garmin.com/de-DE/autonomi/). Think of it as a
+Autoland](https://www.garmin.com/en-US/autonomi/autoland/). Think of it as a
 mechanical guardian angel. If the pilot becomes incapacitated, a passenger can
 activate the system and the aircraft will land automatically. The autonomous
 part is that the system chooses a suitable airport based on the wind, altitude,
@@ -63,7 +63,7 @@ and remaining range, and even contacts air traffic control.
     <figcaption>
         Autoland in action. Passengers are shown key flight information so they
         can see what the aircraft is doing. _Photo by [Garmin
-        Ltd.](https://discover.garmin.com/de-DE/autonomi/)_
+        Ltd.](https://www.garmin.com/en-US/autonomi/autoland/)_
     </figcaption>
 </figure>
 

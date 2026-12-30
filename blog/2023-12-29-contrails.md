@@ -53,7 +53,7 @@ as condensation nuclei and help this happen.
          alt="Diagram showing how contrails form and affect the climate">
     <figcaption>
         Simplified illustration of how contrails form and affect the climate.
-        _Adapted from [Google](https://sites.research.google/contrails/)_
+        _Adapted from [Google](https://sites.research.google/gr/contrails/)_
     </figcaption>
 </figure>
 
@@ -85,7 +85,7 @@ between 2000 and 2018.[^5]
          alt="Pie chart showing the climate impacts of aviation">
     <figcaption>
         The climate impacts of aviation. _Adapted from
-        [Google](https://sites.research.google/contrails/)_
+        [Google](https://sites.research.google/gr/contrails/)_
     </figcaption>
 </figure>
 
@@ -192,9 +192,9 @@ horizons this research opens up.
 - CANSO/Eurocontrol: [Sustainable Skies Conference: Contrails in
   Focus](https://www.eurocontrol.int/event/sustainable-skies-conference-contrails-focus)
 - Google Research: [Project
-  Contrails](https://sites.research.google/contrails/)
+  Contrails](https://sites.research.google/gr/contrails/)
 
-[^1]: DLR, ["Contrails"](https://www.dlr.de/pa/desktopdefault.aspx/tabid-2554/3836_read-5746/)
+[^1]: DLR, ["Contrails"](https://www.dlr.de/de/pa/desktopdefault.aspx/tabid-2554/3836_read-5746/)
 
 [^2]: World Meteorological Organization, ["Homogenitus"](https://cloudatlas.wmo.int/en/homogenitus.html), International Cloud Atlas.
 
@@ -208,7 +208,7 @@ anthropogenic climate forcing for 2000 to
 2018"](https://www.sciencedirect.com/science/article/pii/S1352231020305689)
 
 [^6]: IATA (2023), ["Net zero 2050: sustainable aviation
-fuels"](https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet---alternative-fuels/), Fact Sheet.
+fuels"](https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet-sustainable-aviation-fuels/), Fact Sheet.
 
 [^7]: Ulrike Ebner (2023), ["Die Flugmotoren der Zukunft"](https://www.flugrevue.de/flugzeugbau/effizienzsteigerung-die-strahltriebwerke-der-zukunft-v2/), MTU Aero Engines.
 

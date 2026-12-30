@@ -345,7 +345,7 @@ text by putting a note's name inside double square brackets. You can also link
 to notes that don't exist yet, which fits the bottom-up approach. Obsidian's
 graph view — probably its most distinctive feature — makes it easier to spot
 connections that are harder to see in traditional tools like OneNote. See the
-[Obsidian documentation](https://help.obsidian.md/Linking+notes+and+files/Internal+links)
+[Obsidian documentation](https://obsidian.md/help/Linking+notes+and+files/Internal+links)
 for details.
 
 [^9]: Tools such as Evernote, Notion, and Roam Research now support Markdown

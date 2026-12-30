@@ -164,7 +164,7 @@ autonomous aircraft will become reality. I am convinced, however, that the
 two-pilot cockpit will remain for the foreseeable future, preserving the most
 important layer of redundancy: the human being. To close, here's a slightly
 ironic [quote from Captain Jon
-Horne](https://www.eurocockpit.be/news/when-2-1-0), president of the European
+Horne](https://www.eurocockpit.eu/news/when-2-1-0), president of the European
 Cockpit Association (ECA):
 
 > In the ECA's headquarters, we have secretly developed a product that enables

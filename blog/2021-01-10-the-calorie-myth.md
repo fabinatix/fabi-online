@@ -167,7 +167,7 @@ drastically restrictive.
 - German Federal Ministry of Health: [What does a healthy diet look
   like?](https://gesund.bund.de/gesunde-ernaehrung)
 - Huel GmbH: [A beginner's guide to
-  nutrition](https://de.huel.com/pages/ernaehrungsleitfaden)
+  nutrition](https://de.huel.com/pages/beginners-guide-to-nutrition)
 
 [^1]: Statista Research Department (2020), ["What are your resolutions for
 2021?"](https://de.statista.com/statistik/daten/studie/952182/umfrage/umfrage-in-deutschland-zu-den-beliebtesten-neujahrsvorsaetzen/)

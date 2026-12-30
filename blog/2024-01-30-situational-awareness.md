@@ -234,7 +234,7 @@ I hope you found this article useful and took something away from it!
 ## Further reading
 
 - Flight Safety Foundation (2006), [Situational Awareness Quick Reference and
-  Reminder](https://skybrary.aero/bookshelf/books/640.pdf)
+  Reminder](https://skybrary.aero/sites/default/files/bookshelf/640.pdf)
 - Flight Safety Foundation (2017), [Rethinking the
   Briefing](https://flightsafety.org/asw-article/rethinking-the-briefing/)
 
