@@ -19,11 +19,19 @@ jobs:
       - name: Check links with Lychee
         uses: lycheeverse/lychee-action@v2
         with:
+          # Treat access blocks/rate limits as inconclusive; keep 404s as failures.
+          # Resolve root-relative routes against the checked-out site.
+          # Skip the Fishersci URL that resets automated requests.
           args: >-
             --verbose
             --no-progress
+            --max-concurrency 16
+            --root-dir ${{ github.workspace }}
+            --fallback-extensions md,html
             --scheme http
             --scheme https
+            --accept 200..=299,401,403,429,999
+            --exclude '^https://fscimage\.fishersci\.com/cmsassets/downloads/segment/Scientific/pdf/foodtrack_spring_07\.pdf$'
             './**/*.md'
             './**/*.html'
             './**/*.css'
