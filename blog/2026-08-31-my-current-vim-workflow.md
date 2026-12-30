@@ -194,7 +194,7 @@ make it hard to see which command has just been run.
 
 My setup also takes care of LSP, autocompletion, formatting, linting, and
 debugging. My full configuration is available in my public
-[dotfiles](https://github.com/fabinatix/dotfiles/tree/main/nvim/.config/nvim).
+[dotfiles](https://github.com/fabinatix/.dotfiles/tree/main/nvim/.config/nvim).
 It still changes regularly. That's one of the reasons I want to improve my Lua
 skills: I want to understand the configuration better and adapt it to my
 workflow more deliberately, rather than just piecing it together from examples.

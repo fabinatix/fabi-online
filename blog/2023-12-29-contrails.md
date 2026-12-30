@@ -210,8 +210,7 @@ anthropogenic climate forcing for 2000 to
 [^6]: IATA (2023), ["Net zero 2050: sustainable aviation
 fuels"](https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet---alternative-fuels/), Fact Sheet.
 
-[^7]: Isabel Henrich (2022), ["Explained: How the WET concept
-works"](https://aeroreport.de/de/good-to-know/kurz-erklaert-so-funktioniert-das-wet-konzept), MTU Aero Engines.
+[^7]: Ulrike Ebner (2023), ["Die Flugmotoren der Zukunft"](https://www.flugrevue.de/flugzeugbau/effizienzsteigerung-die-strahltriebwerke-der-zukunft-v2/), MTU Aero Engines.
 
 [^8]: Airbus (2023), ["Contrail-chasing Blue Condor makes Airbus’ first full
 hydrogen-powered
